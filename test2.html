@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interagindo</title>
+</head>
+<body>
+    <h1>Envie uma mensagem</h1>
+    <input type="text" id="mensagem" placeholder="Digite sua mensagem...">
+    <button id="botao">enviar</button>
+
+    <script>
+        let b = document.getElementById("botao")
+        b.addEventListener("click", clicar)
+        b.addEventListener("mouseout", sair)
+
+        function clicar(){
+            b.innerText = "Enviado!"
+        }
+        function sair(){
+            b.innerText = "enviar"
+        }
+    </script>
+</body>
+</html>
